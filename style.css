@@ -1,0 +1,285 @@
+@import url('https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&display=swap');
+
+
+        html {
+            font-family: 'Alan Sans', sans-serif;
+            font-size: 16px;
+            overflow-x: hidden;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .navbar {
+            background-color: rgba(0, 0, 0, 0.895);
+            overflow: hidden;
+            display: flex;
+            color: whitesmoke;
+            height: 100px;
+            width: 100%;
+            padding: 0;
+            margin: 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo img {
+            margin: 10px;
+        }
+
+        .nav-links {
+            list-style: none;
+            text-decoration: none;
+            display: flex;
+            justify-content: center;
+            margin: auto;
+            padding: 0;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: whitesmoke;
+            display: flex;
+            padding: 20px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .quote-btn {
+            color: rgba(0, 0, 0, 0.895);
+            height: 50px;
+            border: none;
+            padding-right: 5px;
+            border-radius: 12px;
+            margin-top: 25px;
+            font-weight: bold;
+            font-size: 14px;
+            padding: 6px;
+            margin-right: 50px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .quote-btn:hover {
+            background-color: wheat
+        }
+
+        .nav-links a:hover {
+            color: wheat
+        }
+
+        .tent-image {
+            display: inline-block;
+            width: 100%;
+            height: 500px;
+            object-fit: cover
+        }
+
+        .tent-background {
+            position: relative;
+            text-align: center;
+            color: grey;
+        }
+
+        .centered {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-weight: 800;
+            font-size: 32px;
+        }
+
+        .about-us {
+            margin: 50px;
+            display: flex;
+            gap: 50px;
+        }
+
+        .about-img {
+            display: flex;
+            width: 50%;
+            height: 350px;
+            object-fit: cover
+        }
+
+        .about-us-desc {
+            margin-right: 20px;
+            width: 35%;
+        }
+
+        .service-title {
+            font-size: 2rem;
+            margin-bottom: 30px;
+        }
+
+        #services {
+            margin: 50px auto;
+            width: 100%;
+            text-align: center;
+        }
+
+        .tent-container {
+            display: flex;
+            justify-content: space-around;
+            align-items: flex-start;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .small, .medium, .large {
+            border: 2px solid black;
+            width: 25%;
+            border-radius: 10px;
+            padding: 20px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            min-width: 200px;
+        }
+
+        .small-tent-desc, .medium-tent-desc, .large-tent-desc {
+            padding-top: px;
+            margin: auto;
+        }
+
+        .bxs-right-arrow-circle {
+            font-size: 48px;
+            margin: auto;
+            cursor: pointer
+        }
+
+        .small:hover, .medium:hover, .large:hover {
+            background-color: wheat
+        }
+
+        footer {
+            background-color: rgba(0, 0, 0, 0.895);
+            color: whitesmoke;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .footer-header h2, .footer-header p {
+            margin: 0;
+        }
+
+        .footer-header {
+            margin-bottom: 40px;
+        }
+
+        .footer-contact {
+            margin-bottom: 40px
+        }
+
+        .footer-contact p {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            margin: 10px 5px;
+        }
+
+        .footer-contact i {
+            font-size: 1.25rem;
+        }
+
+        a {
+            color: whitesmoke;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: wheat
+        }
+
+        /* --- Responsive styles --- */
+        @media (max-width: 1024px) {
+          .about-us {
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+          }
+
+          .about-img {
+            width: 90%;
+            height: auto;
+          }
+
+          .about-us-desc {
+            width: 90%;
+            margin: 0 auto;
+            text-align: center;
+          }
+
+          .tent-container {
+            flex-direction: column;
+            align-items: center;
+          }
+
+          .small, .medium, .large {
+            width: 80%;
+          }
+        }
+
+        @media (max-width: 768px) {
+          .navbar {
+            flex-direction: column;
+            height: auto;
+            padding: 10px;
+            text-align: center;
+          }
+
+          .nav-links {
+            flex-direction: column;
+            margin: 10px 0;
+            padding: 0;
+          }
+
+          .nav-links a {
+            padding: 10px;
+          }
+
+          .quote-btn {
+            margin: 10px auto;
+            width: 80%;
+          }
+
+          .centered {
+            font-size: 24px;
+            padding: 0 10px;
+            text-align: center;
+          }
+
+          .tent-image {
+            height: 300px;
+          }
+        }
+
+        @media (max-width: 480px) {
+          html {
+            font-size: 14px;
+          }
+
+          .centered {
+            font-size: 18px;
+          }
+
+          .small, .medium, .large {
+            width: 95%;
+            padding: 15px;
+          }
+
+          .footer-contact p {
+            flex-direction: column;
+            text-align: center;
+          }
+
+          .footer-navbar nav p {
+            font-size: 0.9rem;
+          }
+        }
